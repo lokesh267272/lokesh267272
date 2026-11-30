@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Lokesh Sunkara — AI Product and Systems Engineer">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .te { font-family: 'Nirmala UI', 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes waveA { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+    @keyframes waveB { 0%, 100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.3); } }
+    .caret { animation: blink 1.05s steps(1) infinite; }
+    .live-dot { animation: pulse 1.8s ease-in-out infinite; }
+    .bar-a { transform-box: fill-box; transform-origin: center; animation: waveA 1.1s ease-in-out infinite; }
+    .bar-b { transform-box: fill-box; transform-origin: center; animation: waveB 0.95s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .caret, .live-dot, .bar-a, .bar-b { animation: none; }
+    }
+  </style>
+
+  <!-- Outer Frame: Warm Archival Paper (#F5F1E8) -->
+  <rect width="1200" height="430" rx="14" fill="#F5F1E8" />
+  <rect x="1" y="1" width="1198" height="428" rx="13" fill="none" stroke="#B7AD9B" stroke-width="2" />
+
+  <!-- Architectural Grid Hairlines -->
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#D5CCBC" stroke-width="1" />
+  <line x1="0" y1="334" x2="1200" y2="334" stroke="#D5CCBC" stroke-width="1" />
+  <line x1="685" y1="52" x2="685" y2="334" stroke="#D5CCBC" stroke-width="1" />
+  <line x1="300" y1="334" x2="300" y2="430" stroke="#D5CCBC" stroke-width="1" />
+  <line x1="600" y1="334" x2="600" y2="430" stroke="#D5CCBC" stroke-width="1" />
+  <line x1="900" y1="334" x2="900" y2="430" stroke="#D5CCBC" stroke-width="1" />
+
+  <!-- Top Telemetry Masthead -->
+  <circle cx="34" cy="26" r="4.5" fill="#1E7A38" class="live-dot" />
+  <text x="48" y="30" fill="#1D1B18" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">LOKESH SUNKARA // AI PRODUCT &amp; FULL-STACK SYSTEMS ENGINEER</text>
+  <text x="1168" y="30" text-anchor="end" fill="#575148" font-size="11" letter-spacing="1.2" class="mono">HYDERABAD, IN (IST)  ·  AI ENGINEER @ LUX HOSPITALS</text>
+
+  <!-- Left Column: Editorial Headline -->
+  <text x="36" y="92" fill="#8A5300" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">PRODUCTION AI  ·  NEXT.JS 16 &amp; SUPABASE RLS  ·  VOICE &amp; NATIVE RUNTIMES</text>
+
+  <text x="36" y="144" fill="#1D1B18" font-size="42" class="serif">Sub-300ms Voice Runtimes,</text>
+  <text x="36" y="192" fill="#1D1B18" font-size="42" class="serif">Cited Clinical RAG &amp;</text>
+  <text x="36" y="240" fill="#8A5300" font-size="42" font-style="italic" class="serif">Software That Ships</text>
+  <rect x="382" y="206" width="3.5" height="38" rx="1.5" fill="#FAA72A" class="caret" />
+
+  <text x="36" y="278" fill="#4A443C" font-size="14.5" class="sans">Building real-time speech pipelines, multi-tenant Next.js + Supabase SaaS platforms,</text>
+  <text x="36" y="300" fill="#4A443C" font-size="14.5" class="sans">and deterministic LLM evaluation harnesses across Python, TypeScript, Kotlin &amp; Native C#.</text>
+
+  <!-- Right Column: Console Capsule -->
+  <rect x="713" y="76" width="455" height="234" rx="10" fill="#1D1B18" stroke="#1D1B18" stroke-width="1.5" />
+  <line x1="713" y1="114" x2="1168" y2="114" stroke="#332F2A" stroke-width="1" />
+
+  <path d="M731 95 H738 L743 83 L749 106 L755 89 L760 99 L764 95 H771" fill="none" stroke="#F5F1E8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="776" y="82" width="3" height="25" rx="1.5" fill="#FAA72A" />
+  <text x="790" y="99" fill="#F5F1E8" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">NO TYPING // LIVE ENGINE TRACE</text>
+
+  <rect x="1062" y="83" width="42" height="22" rx="4" fill="#2A2622" stroke="#474139" stroke-width="1" />
+  <text x="1083" y="98" text-anchor="middle" fill="#F5F1E8" font-size="10.5" font-weight="600" class="mono">Ctrl</text>
+  <text x="1111" y="98" text-anchor="middle" fill="#A69F93" font-size="11" class="mono">+</text>
+  <rect x="1118" y="83" width="36" height="22" rx="4" fill="#2A2622" stroke="#474139" stroke-width="1" />
+  <text x="1136" y="98" text-anchor="middle" fill="#F5F1E8" font-size="10.5" font-weight="600" class="mono">Win</text>
+
+  <rect x="731" y="128" width="419" height="68" rx="7" fill="#141210" stroke="#2E2A25" stroke-width="1" />
+  <circle cx="747" cy="145" r="4" fill="#FF453A" class="live-dot" />
+  <text x="758" y="149" fill="#FAA72A" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">16 KHZ STREAM · CODE-MIXED TELUGU + ENGLISH</text>
+
+  <g fill="#FAA72A">
+    <rect x="1068" y="137" width="3" height="16" rx="1.5" class="bar-a" />
+    <rect x="1075" y="135" width="3" height="20" rx="1.5" class="bar-b" />
+    <rect x="1082" y="139" width="3" height="12" rx="1.5" class="bar-a" />
+    <rect x="1089" y="134" width="3" height="22" rx="1.5" class="bar-b" />
+    <rect x="1096" y="138" width="3" height="14" rx="1.5" class="bar-a" />
+    <rect x="1103" y="135" width="3" height="20" rx="1.5" class="bar-b" />
+    <rect x="1110" y="140" width="3" height="10" rx="1.5" class="bar-a" />
+    <rect x="1117" y="136" width="3" height="18" rx="1.5" class="bar-b" />
+    <rect x="1124" y="138" width="3" height="14" rx="1.5" class="bar-a" />
+    <rect x="1131" y="135" width="3" height="20" rx="1.5" class="bar-b" />
+  </g>
+
+  <text x="745" y="177" fill="#E3DDD1" font-size="13" class="te">&quot;Nenu 10 o&apos;clock ki office ki vastanu, meeting start cheyandi&quot;</text>
+
+  <rect x="731" y="208" width="419" height="84" rx="7" fill="#25221E" stroke="#FAA72A" stroke-opacity="0.6" stroke-width="1" />
+  <text x="746" y="228" fill="#4ADE80" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">✓ PASTED VIA NATIVEAOT C# FD-3 PIPE · 192 MS MEDIAN</text>
+  <text x="746" y="255" fill="#F5F1E8" font-size="15" font-weight="600" class="sans">I&apos;ll reach the office by ten. Please start the meeting.</text>
+  <rect x="1115" y="241" width="2.5" height="17" fill="#FAA72A" class="caret" />
+  <text x="746" y="278" fill="#B5ADA0" font-size="10.5" class="mono">stt_ms: 183ms  |  paste_restore: 9ms  |  word_diff_guard: &lt;=30%</text>
+
+  <!-- Bottom 4-Metric Ledger -->
+  <text x="36" y="362" fill="#6E665B" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">01 // VOICE LATENCY</text>
+  <text x="36" y="392" fill="#1D1B18" font-size="26" font-weight="700" class="mono">192 ms</text>
+  <text x="36" y="412" fill="#575148" font-size="11.5" class="sans">p50 paste · 296ms p90 (n=45)</text>
+
+  <text x="328" y="362" fill="#6E665B" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">02 // ENGINEERING FOOTPRINT</text>
+  <text x="328" y="392" fill="#1D1B18" font-size="26" font-weight="700" class="mono">117 Repos</text>
+  <text x="328" y="412" fill="#575148" font-size="11.5" class="sans">68 personal + 49 hospital org</text>
+
+  <text x="628" y="362" fill="#6E665B" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">03 // AUTOMATED VERIFICATION</text>
+  <text x="628" y="392" fill="#1D1B18" font-size="26" font-weight="700" class="mono">481 Tests</text>
+  <text x="628" y="412" fill="#575148" font-size="11.5" class="sans">Kotlin unit + Playwright E2E</text>
+
+  <text x="928" y="362" fill="#6E665B" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">04 // ACADEMIC &amp; OSS PROOF</text>
+  <text x="928" y="392" fill="#8A5300" font-size="26" font-weight="700" class="mono">Top 1% · 27 ★</text>
+  <text x="928" y="412" fill="#575148" font-size="11.5" class="sans">B.Comp.Sc. Institute Topper</text>
+</svg>

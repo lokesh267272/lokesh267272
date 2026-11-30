@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" role="img" aria-label="Measured Latency Benchmark and LLM Evaluation Proof">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <rect width="1200" height="284" rx="14" fill="#0F0E0C" />
+  <rect x="1" y="1" width="1198" height="282" rx="13" fill="none" stroke="#2C2823" stroke-width="2" />
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#26231E" stroke-width="1" />
+  <line x1="636" y1="48" x2="636" y2="284" stroke="#26231E" stroke-width="1" />
+
+  <text x="32" y="30" fill="#FAA72A" font-size="11" font-weight="700" letter-spacing="1.5" class="mono">MEASURED ENGINEERING BENCHMARK // LATENCY (MS) &amp; ANTI-HALLUCINATION EVAL</text>
+  <text x="1168" y="30" text-anchor="end" fill="#8C8579" font-size="11" class="mono">OCT 18, 2026 · N = 45 LIVE WINDOWS 11 DICTATIONS</text>
+
+  <!-- LEFT PANEL: Release-to-Paste Latency -->
+  <text x="32" y="76" fill="#F5F1E8" font-size="12" font-weight="700" class="sans">Key-Release → English Pasted Distribution (Scale: 0 – 1,250 ms)</text>
+
+  <!-- 300ms threshold line at x = 32 + (300/1250)*564 = 167.4 -->
+  <line x1="167" y1="90" x2="167" y2="236" stroke="#FAA72A" stroke-width="1.5" stroke-dasharray="4 3" />
+  <text x="172" y="99" fill="#FAA72A" font-size="9.5" font-weight="700" class="mono">300ms instant ceiling</text>
+
+  <!-- Row 1: Legacy Single-Process Hook Stall (500-1250ms => x=258 to 596) -->
+  <text x="32" y="118" fill="#9A9284" font-size="11" class="sans">Prior Single-Process Python/Qt Hook Stall</text>
+  <text x="596" y="118" text-anchor="end" fill="#9A9284" font-size="10.5" class="mono">500 – 1,250 ms</text>
+  <rect x="32" y="124" width="564" height="16" rx="3" fill="#171512" stroke="#28241F" />
+  <rect x="258" y="126" width="336" height="12" rx="2" fill="#3B352D" />
+
+  <!-- Row 2: End-to-End No Typing (192ms p50 => w=87, 296ms p90 => w=133) -->
+  <text x="32" y="162" fill="#F5F1E8" font-size="11" font-weight="600" class="sans">No Typing End-to-End Release → Paste (total_ms)</text>
+  <text x="596" y="162" text-anchor="end" fill="#4ADE80" font-size="10.5" font-weight="700" class="mono">192 ms p50 · 296 ms p90</text>
+  <rect x="32" y="168" width="564" height="16" rx="3" fill="#171512" stroke="#28241F" />
+  <rect x="32" y="170" width="133" height="12" rx="2" fill="#284731" />
+  <rect x="32" y="170" width="87" height="12" rx="2" fill="#4ADE80" />
+
+  <!-- Row 3: Local NativeAOT C# Detach + Clipboard Paste (9ms p50 => w=6, 19ms p90 => w=10) -->
+  <text x="32" y="206" fill="#D5CEC2" font-size="11" class="sans">Local NativeAOT C# fd 3 Pipe + Win32 Clipboard Restore</text>
+  <text x="596" y="206" text-anchor="end" fill="#FAA72A" font-size="10.5" font-weight="700" class="mono">9 ms p50 · 19 ms p90</text>
+  <rect x="32" y="212" width="564" height="16" rx="3" fill="#171512" stroke="#28241F" />
+  <rect x="32" y="214" width="12" height="12" rx="2" fill="#7A5215" />
+  <rect x="32" y="214" width="6" height="12" rx="2" fill="#FAA72A" />
+
+  <text x="32" y="258" fill="#9A9284" font-size="11" class="sans">Takeaway: Isolating Win32 hooks in NativeAOT C# shrank local desktop overhead to 9 ms median,</text>
+  <text x="32" y="273" fill="#9A9284" font-size="11" class="sans">keeping 90% of live multilingual dictations under the 300 ms human-perception threshold.</text>
+
+  <!-- RIGHT PANEL: LLM Quality Eval Harness -->
+  <text x="668" y="76" fill="#F5F1E8" font-size="12" font-weight="700" class="sans">LLM Polish Evaluation Harness (bench/eval_quality.py · 25 Code-Mixed Cases)</text>
+
+  <rect x="668" y="92" width="500" height="74" rx="7" fill="#1E1413" stroke="#5C2B27" />
+  <text x="684" y="113" fill="#FF8A7A" font-size="10.5" font-weight="700" class="mono">✗ REJECTED CANDIDATE // GPT-OSS-120B</text>
+  <text x="684" y="133" fill="#D9D2C5" font-size="11.5" class="sans">Caught inventing English nouns (&quot;deer&quot;, &quot;bride&quot;) when spoken Telugu</text>
+  <text x="684" y="151" fill="#D9D2C5" font-size="11.5" class="sans">clauses omitted gendered pronouns under sub-second temperature settings.</text>
+
+  <rect x="668" y="178" width="500" height="84" rx="7" fill="#151F17" stroke="#2D5A39" />
+  <text x="684" y="199" fill="#4ADE80" font-size="10.5" font-weight="700" class="mono">✓ SHIPPED IN PRODUCTION // GROQ QWEN3.8-27B + DIFF CIRCUIT BREAKER</text>
+  <text x="684" y="219" fill="#D9D2C5" font-size="11.5" class="sans">Selected for faithful code-mixed grammar polish (200–350 ms) wrapped in a</text>
+  <text x="684" y="237" fill="#D9D2C5" font-size="11.5" class="sans">deterministic check: if word-level edit distance exceeds 30%, runtime</text>
+  <text x="684" y="253" fill="#FAA72A" font-size="11" font-weight="600" class="mono">discards the LLM rewrite and pastes raw streaming STT safely.</text>
+</svg>
