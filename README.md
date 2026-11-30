@@ -10,9 +10,7 @@
   <br />
 
   <p>
-    <a href="https://no-typing.vercel.app"><img src="https://img.shields.io/badge/LIVE_PRODUCT-NO_TYPING_(192ms_VOICE_AI)-FAA72A?style=for-the-badge&labelColor=171512&logoColor=171512" alt="No Typing Live Product" /></a>
-    <a href="mailto:sunkaralokesh0@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sunkaralokesh0%40gmail.com-F5F1E8?style=for-the-badge&labelColor=171512" alt="Email Lokesh Sunkara" /></a>
-    <a href="https://www.upwork.com/freelancers/~0127427cc8ca306edf"><img src="https://img.shields.io/badge/UPWORK-ENTERPRISE_%26_SAAS_ENGINEER-30D158?style=for-the-badge&labelColor=171512" alt="Upwork Profile" /></a>
+    <a href="https://no-typing.vercel.app"><img src="https://img.shields.io/badge/NO_TYPING-192ms_VOICE_AI-FAA72A?style=flat-square&labelColor=171512" alt="No Typing Live Product" /></a>&nbsp;&nbsp;<a href="mailto:sunkaralokesh0@gmail.com"><img src="https://img.shields.io/badge/CONTACT-sunkaralokesh0%40gmail.com-F5F1E8?style=flat-square&labelColor=171512" alt="Email Lokesh Sunkara" /></a>&nbsp;&nbsp;<a href="https://www.upwork.com/freelancers/~0127427cc8ca306edf"><img src="https://img.shields.io/badge/UPWORK-AVAILABLE_FOR_BUILDS-30D158?style=flat-square&labelColor=171512" alt="Upwork Profile" /></a>
   </p>
 </div>
 
