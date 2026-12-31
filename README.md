@@ -56,7 +56,7 @@ I am an **AI Engineer at Lux Hospitals** (Hyderabad) and the creator of **[No Ty
 | **[RoadMapAI](https://github.com/lokesh267272/RoadMapAi)**<br/><sub>Public Repo · Built with Lovable</sub> | `React` · `TypeScript` · `Supabase` · `Gemini Voice Agent` · `Tailwind` | Replaces ephemeral chat study plans with persistent **Supabase PostgreSQL** curriculum graphs and an interactive voice-agent tutor anchored to saved learner state. |
 | **[AWS Atlas](https://github.com/lokesh267272/aws-atlas)**<br/><sub>Public Repo · **175 Commits**</sub> | `TypeScript` · `React 19` · `Three.js` · `Vitest` | Interactive visual AWS course covering cloud foundations and IAM, EC2, S3, VPC, and RDS, with hands-on simulations and **1,300+ test cases**. |
 | **[StudyTheSkill](https://github.com/lokesh267272/studytheskill)** & **[Live Audio 3D](https://github.com/lokesh267272/Live-Audio-Interactive-Website)** | `Next.js` · `TypeScript` · `Three.js` · `Web Audio API` | **105-commit** Next.js learning platform for Python, DSA, and DBMS, built with a collaborator & a Gemini live-audio demo with a 3D audio-reactive visualizer. |
-| **[Hare Krishna Home Care](https://harekrishnahomecare.netlify.app/)** | `Flutter` · `Firebase` · `React` · `Tailwind CSS` · `Google Play` | Dual-surface healthcare platform separating zero-login urgent web intake from authenticated shift scheduling on Android. |
+| **[Hare Krishna Home Care](https://harekrishnahomecare.netlify.app/)** | `React` · `TypeScript` · `Tailwind CSS` · `Flutter` · `Firebase` | Website for a Hyderabad home care company, plus a mobile app for booking caregivers, nurses, patient attendants, and babysitters, with an integrated payment flow. |
 
 ---
 
