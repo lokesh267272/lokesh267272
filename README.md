@@ -71,5 +71,5 @@ QUALITY/OPS :: Playwright E2E · Vitest · pytest · JUnit · AWS (RDS, S3, Lamb
 ```
 
 <div align="center">
-  <sub><b>Sunkara Lokesh</b> · B.Comp.Sc. (2021–2025, Institute Topper) · Hyderabad, India · Reach out directly at <a href="mailto:sunkaralokesh0@gmail.com">sunkaralokesh0@gmail.com</a></sub>
+  <sub><b>Sunkara Lokesh</b> · B.Tech CSE (AI & ML), 2021–2025, Institute Topper · Hyderabad, India · Reach out directly at <a href="mailto:sunkaralokesh0@gmail.com">sunkaralokesh0@gmail.com</a></sub>
 </div>
